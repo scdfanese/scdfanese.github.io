@@ -31,6 +31,12 @@
     .logo-img {
       padding: 0.5em 1em 0;
       border: 0;
+
+      img {
+        display: block;
+        height: 5em;
+        width: auto;
+      }
     }
 
     .logo {
