@@ -15,7 +15,7 @@ menu-position:
         <div class="relative z-10 flex flex-col items-center">
             <!-- LOGO PLACEHOLDER / EMBLEM -->
             <div class="mb-4 bg-white p-3 rounded-2xl shadow-xl border-2 border-fanese-gold flex items-center justify-center w-24 h-24 sm:w-28 sm:h-28">
-              <img src="{{ "assets/images/Logo SCD Fanese scuro small.png" | relative_url }}" alt="Logo SCD Fanese" />
+              <img src="{{ "assets/images/Logo Fanese dark small.png" | relative_url }}" alt="Logo SCD Fanese" />
             </div>
             <!-- TITLE & SUBTITLE -->
             <span class="inline-block bg-fanese-gold text-slate-900 font-extrabold text-xs tracking-widest uppercase px-3 py-1 rounded-full mb-3 shadow-md">
